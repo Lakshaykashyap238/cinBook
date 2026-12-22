@@ -1,0 +1,376 @@
+
+/* ================================
+   CINBOOK FIXED NAVBAR
+================================ */
+
+.cin-navbar {
+  width: 100%;
+  height: 70px;
+  padding: 0 6%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  background: rgba(9, 12, 22, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo */
+
+.cin-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: -1px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cin-logo span {
+  color: #e50914;
+}
+
+.cin-logo svg {
+  margin-left: 7px;
+  color: #e50914;
+}
+
+/* Navigation */
+
+.cin-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 34px;
+  flex: 1;
+}
+
+.cin-nav-links button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 10px 0;
+  border: none;
+  background: transparent;
+
+  color: #c6c6cf;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.cin-nav-links button:hover {
+  color: #ffffff;
+}
+
+/* Right Actions */
+
+.cin-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cin-language-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 9px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cin-language-btn:hover {
+  background: rgba(229, 9, 20, 0.16);
+  border-color: #e50914;
+  color: #ffffff;
+}
+
+/* Profile */
+
+.cin-profile-wrapper {
+  position: relative;
+}
+
+.cin-profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 9px 12px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+
+  background: transparent;
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cin-profile-btn:hover,
+.cin-profile-btn.active {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.cin-profile-chevron {
+  transition: transform 0.25s ease;
+}
+
+.cin-profile-chevron.rotate {
+  transform: rotate(180deg);
+}
+
+/* Profile Dropdown */
+
+.cin-profile-menu {
+  position: absolute;
+  top: calc(100% + 14px);
+  right: 0;
+
+  width: 235px;
+  padding: 13px;
+
+  background: #171b29;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 13px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  animation: cinDropdown 0.2s ease;
+}
+
+@keyframes cinDropdown {
+  from {
+    opacity: 0;
+    transform: translateY(-7px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cin-profile-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 5px 13px;
+}
+
+.cin-profile-avatar {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: rgba(229, 9, 20, 0.15);
+  color: #ff4a53;
+}
+
+.cin-profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.cin-profile-details strong {
+  overflow: hidden;
+  color: #ffffff;
+  font-size: 14px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cin-profile-details span {
+  color: #999eae;
+  font-size: 12px;
+}
+
+.cin-profile-divider {
+  height: 1px;
+  margin: 3px 0 9px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cin-logout-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 11px 10px;
+  border: none;
+  border-radius: 8px;
+
+  background: transparent;
+  color: #ff626a;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cin-logout-btn:hover {
+  background: rgba(229, 9, 20, 0.13);
+}
+
+/* Mobile */
+
+.cin-mobile-menu {
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px;
+  border: none;
+  border-radius: 7px;
+
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.cin-mobile-language {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+  .cin-navbar {
+    padding: 0 4%;
+    gap: 15px;
+  }
+
+  .cin-nav-links {
+    gap: 18px;
+  }
+
+  .cin-nav-actions {
+    gap: 10px;
+  }
+}
+
+@media (max-width: 700px) {
+  .cin-navbar {
+    height: 68px;
+    padding: 0 18px;
+    gap: 10px;
+  }
+
+  .cin-logo {
+    font-size: 22px;
+  }
+
+  .cin-nav-links {
+    position: absolute;
+    top: 68px;
+    left: 0;
+
+    width: 100%;
+    padding: 15px 20px 20px;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+
+    background: #0d111e;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+  }
+
+  .cin-nav-links.active {
+    display: flex;
+  }
+
+  .cin-nav-links button {
+    width: 100%;
+    padding: 13px 10px;
+    border-radius: 7px;
+    font-size: 14px;
+  }
+
+  .cin-nav-links button:hover {
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .cin-nav-actions {
+    margin-left: auto;
+    gap: 8px;
+  }
+
+  .cin-language-btn {
+    display: none;
+  }
+
+  .cin-mobile-language {
+    display: flex !important;
+  }
+
+  .cin-mobile-menu {
+    display: flex;
+  }
+
+  .cin-profile-btn {
+    padding: 8px;
+  }
+
+  .cin-user-name,
+  .cin-profile-chevron {
+    display: none;
+  }
+
+  .cin-profile-menu {
+    right: -42px;
+    width: 225px;
+  }
+}
+
+@media (max-width: 380px) {
+  .cin-navbar {
+    padding: 0 12px;
+  }
+
+  .cin-logo {
+    font-size: 20px;
+  }
+}

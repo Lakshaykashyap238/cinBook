@@ -1,0 +1,383 @@
+
+/* =====================================
+   CINBOOK SIGN UP PAGE
+===================================== */
+
+.signup-page {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  min-height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px 16px;
+  color: #ffffff;
+}
+
+/* =====================================
+   SIGN UP CARD
+===================================== */
+
+.signup-card {
+  width: 100%;
+  max-width: 460px;
+
+  padding: 35px 38px;
+
+  background: rgba(12, 12, 12, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.55),
+    0 0 25px rgba(180, 0, 20, 0.08);
+
+  animation: signupFadeIn 0.6s ease;
+}
+
+/* =====================================
+   LOGO
+===================================== */
+
+.signup-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-bottom: 22px;
+
+  color: #e50914;
+}
+
+.signup-logo svg {
+  color: #e50914;
+}
+
+.signup-logo > span {
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.signup-logo > span > span {
+  color: #e50914;
+}
+
+/* =====================================
+   HEADING
+===================================== */
+
+.signup-heading {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.signup-heading h1 {
+  margin: 0 0 9px;
+
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.signup-heading p {
+  margin: 0;
+
+  color: #a5a5a5;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   FORM
+===================================== */
+
+.signup-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.signup-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.signup-input-group label {
+  color: #e2e2e2;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* =====================================
+   INPUT WRAPPER
+===================================== */
+
+.signup-input-wrapper {
+  width: 100%;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 0 14px;
+
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 9px;
+
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.signup-input-wrapper > svg {
+  flex-shrink: 0;
+  color: #999999;
+  transition: color 0.25s ease;
+}
+
+.signup-input-wrapper:focus-within {
+  border-color: #e50914;
+  background: rgba(255, 255, 255, 0.075);
+  box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.12);
+}
+
+.signup-input-wrapper:focus-within > svg {
+  color: #e50914;
+}
+
+/* =====================================
+   INPUT FIELDS
+===================================== */
+
+.signup-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #ffffff;
+  font-size: 13px;
+  font-family: inherit;
+}
+
+.signup-input-wrapper input::placeholder {
+  color: #777777;
+  opacity: 1;
+}
+
+.signup-input-wrapper input:focus {
+  outline: none;
+}
+
+/* =====================================
+   PASSWORD EYE BUTTON
+===================================== */
+
+.signup-eye-btn {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 4px;
+
+  border: none;
+  outline: none;
+  background: transparent;
+
+  color: #999999;
+  cursor: pointer;
+
+  transition: color 0.25s ease;
+}
+
+.signup-eye-btn:hover {
+  color: #e50914;
+}
+
+/* =====================================
+   CREATE ACCOUNT BUTTON
+===================================== */
+
+.signup-submit-btn {
+  width: 100%;
+  min-height: 49px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 7px;
+  padding: 12px 16px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: linear-gradient(135deg, #e50914, #a8000b);
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 18px rgba(229, 9, 20, 0.22);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.signup-submit-btn:hover {
+  background: linear-gradient(135deg, #ff1722, #c9000d);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(229, 9, 20, 0.35);
+}
+
+.signup-submit-btn:active {
+  transform: translateY(0);
+}
+
+/* =====================================
+   SIGN IN FOOTER
+===================================== */
+
+.signup-footer {
+  margin-top: 25px;
+  padding-top: 19px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+
+  text-align: center;
+}
+
+.signup-footer p {
+  margin: 0;
+
+  color: #a5a5a5;
+  font-size: 13px;
+}
+
+.signup-footer button {
+  margin-left: 6px;
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #e50914;
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.signup-footer button:hover {
+  color: #ff4b55;
+  text-decoration: underline;
+}
+
+/* =====================================
+   ANIMATION
+===================================== */
+
+@keyframes signupFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 768px) {
+  .signup-card {
+    max-width: 440px;
+    padding: 32px 30px;
+  }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 480px) {
+  .signup-page {
+    padding: 15px 10px;
+  }
+
+  .signup-card {
+    max-width: 100%;
+    padding: 27px 21px;
+    border-radius: 14px;
+  }
+
+  .signup-logo {
+    margin-bottom: 18px;
+  }
+
+  .signup-logo > span {
+    font-size: 24px;
+  }
+
+  .signup-heading h1 {
+    font-size: 24px;
+  }
+
+  .signup-heading p {
+    font-size: 12px;
+  }
+
+  .signup-card form {
+    gap: 15px;
+  }
+
+  .signup-input-wrapper {
+    height: 46px;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 360px) {
+  .signup-card {
+    padding: 24px 16px;
+  }
+
+  .signup-heading h1 {
+    font-size: 22px;
+  }
+}

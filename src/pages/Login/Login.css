@@ -1,0 +1,337 @@
+
+/* ==========================================
+   CINBOOK - LOGIN PAGE
+   Login Form & UI Styling Only
+========================================== */
+
+/* LOGIN CONTAINER */
+
+.login-container {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   CINBOOK BRAND
+========================================== */
+
+.login-brand {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.brand-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #e50914;
+  background: #1b0b0d;
+  border: 1px solid rgba(229, 9, 20, 0.35);
+  border-radius: 14px;
+}
+
+.login-brand h1 {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: #ffffff;
+}
+
+.login-brand h1 span {
+  color: #e50914;
+}
+
+.login-brand p {
+  margin-top: 7px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #888888;
+}
+
+/* ==========================================
+   LOGIN CARD
+========================================== */
+
+.login-card {
+  width: 100%;
+  padding: 34px 32px;
+
+  background: rgba(19, 19, 19, 0.95);
+  border: 1px solid #292929;
+  border-radius: 12px;
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.5),
+    0 0 30px rgba(180, 0, 20, 0.05);
+}
+
+/* ==========================================
+   LOGIN HEADING
+========================================== */
+
+.login-heading {
+  margin-bottom: 28px;
+}
+
+.login-heading h2 {
+  margin: 0 0 8px;
+  font-size: 25px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.login-heading p {
+  margin: 0;
+  color: #929292;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   INPUT GROUPS
+========================================== */
+
+.login-input-group {
+  margin-bottom: 21px;
+}
+
+.login-input-group label {
+  display: block;
+  margin-bottom: 9px;
+
+  font-size: 13px;
+  font-weight: 600;
+  color: #dddddd;
+}
+
+.login-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  height: 49px;
+  padding: 0 13px;
+
+  background: #101010;
+  border: 1px solid #353535;
+  border-radius: 6px;
+
+  color: #777777;
+  transition: 0.25s ease;
+}
+
+.login-input-wrapper:focus-within {
+  border-color: #e50914;
+  box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.10);
+}
+
+.login-input-wrapper input {
+  width: 100%;
+  height: 100%;
+
+  background: transparent;
+  border: none;
+  outline: none;
+
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.login-input-wrapper input::placeholder {
+  color: #666666;
+}
+
+.login-input-wrapper input:focus {
+  outline: none;
+}
+
+/* ==========================================
+   PASSWORD TOGGLE
+========================================== */
+
+.password-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 4px;
+  background: transparent;
+  border: none;
+
+  color: #888888;
+  cursor: pointer;
+}
+
+.password-toggle:hover {
+  color: #e50914;
+}
+
+/* ==========================================
+   REMEMBER ME AND FORGOT PASSWORD
+========================================== */
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+
+  margin: 5px 0 25px;
+}
+
+.remember-option {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #aaaaaa;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.remember-option input {
+  accent-color: #e50914;
+  cursor: pointer;
+}
+
+.forgot-password {
+  padding: 0;
+  background: transparent;
+  border: none;
+
+  color: #ed2633;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.forgot-password:hover {
+  color: #ff525d;
+}
+
+/* ==========================================
+   SIGN IN BUTTON
+========================================== */
+
+.login-submit-btn {
+  width: 100%;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  background: #b00015;
+  border: 1px solid #d20b20;
+  border-radius: 6px;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.login-submit-btn:hover {
+  background: #e50914;
+  box-shadow: 0 5px 20px rgba(229, 9, 20, 0.25);
+  transform: translateY(-1px);
+}
+
+.login-submit-btn span {
+  font-size: 19px;
+}
+
+/* ==========================================
+   SIGNUP SECTION
+========================================== */
+
+.login-signup {
+  margin-top: 25px;
+  padding-top: 22px;
+
+  border-top: 1px solid #292929;
+  text-align: center;
+}
+
+.login-signup p {
+  margin: 0;
+  font-size: 13px;
+  color: #999999;
+}
+
+.login-signup button {
+  margin-left: 6px;
+  padding: 0;
+
+  background: transparent;
+  border: none;
+
+  color: #ed2633;
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.login-signup button:hover {
+  color: #ff525d;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.login-footer {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.login-footer p {
+  margin: 6px 0;
+  color: #666666;
+  font-size: 11px;
+}
+
+/* ==========================================
+   TABLET & MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 480px) {
+
+  .login-brand {
+    margin-bottom: 24px;
+  }
+
+  .login-brand h1 {
+    font-size: 33px;
+  }
+
+  .login-card {
+    padding: 28px 21px;
+  }
+
+  .login-heading h2 {
+    font-size: 23px;
+  }
+
+  .login-options {
+    gap: 6px;
+  }
+
+  .remember-option,
+  .forgot-password {
+    font-size: 11px;
+  }
+}
